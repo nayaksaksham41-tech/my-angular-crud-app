@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+setx PATH "$env:PATH;C:\Program Files\Git\cmd"setx PATH "$env:PATH;C:\Program Files\Git\cmd"setx PATH "$env:PATH;C:\Program Files\Git\cmd"setx PATH "$env:PATH;C:\Program Files\Git\cmd"from flask import Flask, request, jsonify
 from flask_cors import CORS
 from flask_sqlalchemy import SQLAlchemy
 import uuid
